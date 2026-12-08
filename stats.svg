@@ -15,14 +15,14 @@
 	fill="none"
 	stroke="#58a6ff"
 	stroke-width="14"
-	stroke-dasharray="269.45440189839655 282.7433388230814"
+	stroke-dasharray="269.73714523721964 282.7433388230814"
 	stroke-dashoffset="0"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
 	<rect x="30" y="142" width="8" height="8" rx="2" fill="#58a6ff" />
 	<text x="46" y="148" font-family="monospace" font-size="10" fill="#58a6ff">C</text>
-	<text x="110" y="148" font-family="monospace" font-size="10" fill="#58a6ff">(95.3%)</text>
+	<text x="110" y="148" font-family="monospace" font-size="10" fill="#58a6ff">(95.4%)</text>
 	</g>
 	
 	<circle
@@ -31,7 +31,7 @@
 	stroke="#3fb950"
 	stroke-width="14"
 	stroke-dasharray="8.76504350351553 282.7433388230814"
-	stroke-dashoffset="-269.45440189839655"
+	stroke-dashoffset="-269.73714523721964"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
@@ -46,7 +46,7 @@
 	stroke="#d29922"
 	stroke-width="14"
 	stroke-dasharray="2.261946710584653 282.7433388230814"
-	stroke-dashoffset="-278.2194454019121"
+	stroke-dashoffset="-278.5021887407352"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
@@ -61,7 +61,7 @@
 	stroke="#f85149"
 	stroke-width="14"
 	stroke-dasharray="0.8482300164692449 282.7433388230814"
-	stroke-dashoffset="-280.48139211249674"
+	stroke-dashoffset="-280.7641354513199"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
@@ -76,7 +76,7 @@
 	stroke="#a371f7"
 	stroke-width="14"
 	stroke-dasharray="0.5654866776461632 282.7433388230814"
-	stroke-dashoffset="-281.329622128966"
+	stroke-dashoffset="-281.6123654677891"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
@@ -90,8 +90,8 @@
 	fill="none"
 	stroke="#db6d28"
 	stroke-width="14"
-	stroke-dasharray="0.5654866776461632 282.7433388230814"
-	stroke-dashoffset="-281.89510880661214"
+	stroke-dasharray="0.5654866776461319 282.7433388230814"
+	stroke-dashoffset="-282.1778521454353"
 	transform="rotate(-90 90 75)"
 	/>
 	<g>
